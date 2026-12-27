@@ -1,4 +1,4 @@
-name: Generate Snake Animation
+name: New Generate Snake Animation
 
 on:
   schedule:
@@ -8,7 +8,7 @@ on:
   push:
     branches:
     - main
-
+#his work
 jobs:
   generate:
     runs-on: ubuntu-latest
